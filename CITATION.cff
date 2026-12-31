@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "stackstock"
+abstract: "StackStock — themed stock packs settling into real tokenized equities on Robinhood Chain (rebrand of StockPackz)."
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/stackstock"
+url: "https://github.com/DSKPutra/stackstock"
